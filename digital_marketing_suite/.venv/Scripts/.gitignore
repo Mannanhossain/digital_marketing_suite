@@ -1,7 +1,0 @@
-# Ignore virtual environments
-marketing_env/
-digital_marketing_suite/.venv/
-
-# Ignore Python cache
-__pycache__/
-*.pyc
